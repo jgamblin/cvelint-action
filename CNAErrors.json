@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T19:35:18Z",
+  "generatedAt": "2026-11-29T05:44:12Z",
   "results": [
     {
       "cna": "1E",
@@ -2479,9 +2479,9 @@
       "cna": "VulDB",
       "errors": [
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 1561},
-        {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 1937},
+        {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 1940},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 1},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 110008}
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 110248}
       ]
     },
     {
@@ -2553,10 +2553,10 @@
     {
       "cna": "Wordfence",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 15559},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 15560},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 53},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 237},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 37420},
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 37424},
         {"errorCode": "E020", "errorName": "check-unicode-escape-sequences", "errorCount": 3}
       ]
     },
@@ -3359,7 +3359,7 @@
       "cna": "mitre",
       "errors": [
         {"errorCode": "E002", "errorName": "check-duplicate-reference-url", "errorCount": 1096},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 114673},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 114675},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 114066},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 114066},
         {"errorCode": "E010", "errorName": "check-invalid-self-references", "errorCount": 166},
