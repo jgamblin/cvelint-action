@@ -131,7 +131,7 @@
 "CODRA","E007","check-invalid-version-string",17
 "CODRA","E011","check-custom-version-type",6
 "CPANSec","E007","check-invalid-version-string",2
-"CPANSec","E011","check-custom-version-type",521
+"CPANSec","E011","check-custom-version-type",548
 "CPANSec","E019","check-cna-rules-v4-timeline",748
 "CSA","E006","check-affected-product-present",1
 "CSA","E007","check-invalid-version-string",90
@@ -799,12 +799,12 @@
 "Vivo","E007","check-invalid-version-string",23
 "Vivo","E011","check-custom-version-type",11
 "VulDB","E007","check-invalid-version-string",1567
-"VulDB","E008","check-invalid-vendor-string",1945
+"VulDB","E008","check-invalid-vendor-string",1951
 "VulDB","E011","check-custom-version-type",1
-"VulDB","E019","check-cna-rules-v4-timeline",110578
+"VulDB","E019","check-cna-rules-v4-timeline",110816
 "VulnCheck","E002","check-duplicate-reference-url",4
 "VulnCheck","E004","check-leading-trailing-space",1
-"VulnCheck","E007","check-invalid-version-string",7268
+"VulnCheck","E007","check-invalid-version-string",7271
 "VulnCheck","E011","check-custom-version-type",4765
 "VulnCheck","E019","check-cna-rules-v4-timeline",278
 "VulnCheck","E020","check-unicode-escape-sequences",1
@@ -1174,11 +1174,11 @@
 "microsoft","E011","check-custom-version-type",140118
 "microsoft","E016","check-cna-rules-v4-descriptions",11488
 "mitre","E002","check-duplicate-reference-url",1096
-"mitre","E007","check-invalid-version-string",114675
+"mitre","E007","check-invalid-version-string",114677
 "mitre","E008","check-invalid-vendor-string",114066
 "mitre","E009","check-invalid-product-string",114066
 "mitre","E010","check-invalid-self-references",166
-"mitre","E011","check-custom-version-type",1102
+"mitre","E011","check-custom-version-type",1104
 "mitre","E020","check-unicode-escape-sequences",4
 "mongodb","E004","check-leading-trailing-space",5
 "mongodb","E007","check-invalid-version-string",133
@@ -1274,7 +1274,7 @@
 "redhat","E008","check-invalid-vendor-string",8370
 "redhat","E009","check-invalid-product-string",6748
 "redhat","E011","check-custom-version-type",59
-"redhat","E019","check-cna-rules-v4-timeline",9506
+"redhat","E019","check-cna-rules-v4-timeline",9510
 "redhat","E020","check-unicode-escape-sequences",1
 "redhat-cnalr","E007","check-invalid-version-string",18
 "redhat-cnalr","E011","check-custom-version-type",3
@@ -1385,7 +1385,7 @@
 "zdi","E009","check-invalid-product-string",7
 "zdi","E011","check-custom-version-type",61
 "zephyr","E004","check-leading-trailing-space",2
-"zephyr","E007","check-invalid-version-string",189
+"zephyr","E007","check-invalid-version-string",190
 "zephyr","E011","check-custom-version-type",94
 "zte","E004","check-leading-trailing-space",16
 "zte","E007","check-invalid-version-string",135
