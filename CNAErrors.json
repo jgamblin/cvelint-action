@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:55:58Z",
+  "generatedAt": "2026-12-06T05:55:59Z",
   "results": [
     {
       "cna": "1E",
@@ -406,7 +406,7 @@
       "cna": "CPANSec",
       "errors": [
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 2},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 553},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 563},
         {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 748}
       ]
     },
@@ -1330,7 +1330,7 @@
     {
       "cna": "Linux",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 151205}
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 151990}
       ]
     },
     {
@@ -2505,8 +2505,8 @@
       "errors": [
         {"errorCode": "E002", "errorName": "check-duplicate-reference-url", "errorCount": 4},
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 1},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 7757},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 4901},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 7844},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 4903},
         {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 278},
         {"errorCode": "E020", "errorName": "check-unicode-escape-sequences", "errorCount": 1}
       ]
