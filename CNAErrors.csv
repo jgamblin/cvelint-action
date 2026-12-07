@@ -251,8 +251,9 @@
 "FB","E007","check-invalid-version-string",69
 "FERMAX","E007","check-invalid-version-string",2
 "FERMAX","E011","check-custom-version-type",4
-"FSI","E007","check-invalid-version-string",15
-"FSI","E011","check-custom-version-type",34
+"FSI","E007","check-invalid-version-string",25
+"FSI","E010","check-invalid-self-references",1
+"FSI","E011","check-custom-version-type",39
 "FSOFT","E011","check-custom-version-type",6
 "FSOFT","E019","check-cna-rules-v4-timeline",32
 "FTI","E011","check-custom-version-type",8
@@ -425,7 +426,7 @@
 "Liferay","E004","check-leading-trailing-space",1
 "Liferay","E007","check-invalid-version-string",5
 "Linaro","E007","check-invalid-version-string",12
-"Linux","E007","check-invalid-version-string",151990
+"Linux","E007","check-invalid-version-string",154243
 "Logitech","E006","check-affected-product-present",1
 "Logitech","E007","check-invalid-version-string",6
 "Logitech","E011","check-custom-version-type",13
@@ -516,7 +517,7 @@
 "Nintendo","E011","check-custom-version-type",1
 "Nitro","E011","check-custom-version-type",1
 "Nokia","E003","check-description-length",1
-"Nokia","E007","check-invalid-version-string",72
+"Nokia","E007","check-invalid-version-string",73
 "Nozomi","E007","check-invalid-version-string",477
 "Nozomi","E011","check-custom-version-type",103
 "Nutanix","E011","check-custom-version-type",4
@@ -545,7 +546,7 @@
 "OX","E004","check-leading-trailing-space",36
 "OX","E007","check-invalid-version-string",199
 "Octopus","E007","check-invalid-version-string",1
-"Octopus","E011","check-custom-version-type",336
+"Octopus","E011","check-custom-version-type",338
 "Okta","E007","check-invalid-version-string",33
 "Okta","E011","check-custom-version-type",2
 "Omnissa","E007","check-invalid-version-string",22
@@ -805,13 +806,13 @@
 "Vivo","E007","check-invalid-version-string",23
 "Vivo","E011","check-custom-version-type",11
 "VulDB","E007","check-invalid-version-string",1568
-"VulDB","E008","check-invalid-vendor-string",1986
+"VulDB","E008","check-invalid-vendor-string",1987
 "VulDB","E011","check-custom-version-type",1
-"VulDB","E019","check-cna-rules-v4-timeline",112304
+"VulDB","E019","check-cna-rules-v4-timeline",112448
 "VulnCheck","E002","check-duplicate-reference-url",4
 "VulnCheck","E004","check-leading-trailing-space",1
 "VulnCheck","E007","check-invalid-version-string",7851
-"VulnCheck","E011","check-custom-version-type",4916
+"VulnCheck","E011","check-custom-version-type",4920
 "VulnCheck","E019","check-cna-rules-v4-timeline",278
 "VulnCheck","E020","check-unicode-escape-sequences",1
 "WDC PSIRT","E004","check-leading-trailing-space",13
@@ -1278,7 +1279,7 @@
 "rapid7","E019","check-cna-rules-v4-timeline",72
 "redhat","E002","check-duplicate-reference-url",668
 "redhat","E006","check-affected-product-present",41
-"redhat","E007","check-invalid-version-string",25408
+"redhat","E007","check-invalid-version-string",25477
 "redhat","E008","check-invalid-vendor-string",8370
 "redhat","E009","check-invalid-product-string",6748
 "redhat","E011","check-custom-version-type",59
