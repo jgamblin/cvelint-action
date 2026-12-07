@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T19:55:22Z",
+  "generatedAt": "2026-12-07T06:20:29Z",
   "results": [
     {
       "cna": "1E",
@@ -801,8 +801,9 @@
     {
       "cna": "FSI",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 15},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 34}
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 25},
+        {"errorCode": "E010", "errorName": "check-invalid-self-references", "errorCount": 1},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 39}
       ]
     },
     {
@@ -1330,7 +1331,7 @@
     {
       "cna": "Linux",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 151990}
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 154243}
       ]
     },
     {
@@ -1601,7 +1602,7 @@
       "cna": "Nokia",
       "errors": [
         {"errorCode": "E003", "errorName": "check-description-length", "errorCount": 1},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 72}
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 73}
       ]
     },
     {
@@ -1695,7 +1696,7 @@
       "cna": "Octopus",
       "errors": [
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 1},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 336}
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 338}
       ]
     },
     {
@@ -2495,9 +2496,9 @@
       "cna": "VulDB",
       "errors": [
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 1568},
-        {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 1986},
+        {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 1987},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 1},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 112304}
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 112448}
       ]
     },
     {
@@ -2506,7 +2507,7 @@
         {"errorCode": "E002", "errorName": "check-duplicate-reference-url", "errorCount": 4},
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 1},
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 7851},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 4916},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 4920},
         {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 278},
         {"errorCode": "E020", "errorName": "check-unicode-escape-sequences", "errorCount": 1}
       ]
@@ -3603,7 +3604,7 @@
       "errors": [
         {"errorCode": "E002", "errorName": "check-duplicate-reference-url", "errorCount": 668},
         {"errorCode": "E006", "errorName": "check-affected-product-present", "errorCount": 41},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 25408},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 25477},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 8370},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 6748},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 59},
