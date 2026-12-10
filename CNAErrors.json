@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T09:47:14Z",
+  "generatedAt": "2026-12-10T02:27:56Z",
   "results": [
     {
       "cna": "1E",
@@ -71,7 +71,7 @@
       "cna": "AISLE",
       "errors": [
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 12},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 68}
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 69}
       ]
     },
     {
@@ -96,7 +96,7 @@
       "errors": [
         {"errorCode": "E006", "errorName": "check-affected-product-present", "errorCount": 12},
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 22},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 376}
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 377}
       ]
     },
     {
@@ -392,8 +392,8 @@
       "cna": "CIRCL",
       "errors": [
         {"errorCode": "E006", "errorName": "check-affected-product-present", "errorCount": 3},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 563},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 8}
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 564},
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 12}
       ]
     },
     {
@@ -407,7 +407,7 @@
       "cna": "CPANSec",
       "errors": [
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 2},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 575},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 584},
         {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 748}
       ]
     },
@@ -600,7 +600,7 @@
       "errors": [
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 36},
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 3},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 295}
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 316}
       ]
     },
     {
@@ -729,7 +729,7 @@
       "errors": [
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 1},
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 8},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 20}
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 22}
       ]
     },
     {
@@ -896,7 +896,7 @@
       "cna": "GRAFANA",
       "errors": [
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 4},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 161},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 163},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 55}
       ]
     },
@@ -934,7 +934,7 @@
         {"errorCode": "E001", "errorName": "check-reference-url-protocol", "errorCount": 1},
         {"errorCode": "E002", "errorName": "check-duplicate-reference-url", "errorCount": 18},
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 517},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 34885},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 35016},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 33},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 32},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 123},
@@ -953,7 +953,7 @@
     {
       "cna": "GitLab",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 3601},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 3684},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 3},
         {"errorCode": "E020", "errorName": "check-unicode-escape-sequences", "errorCount": 1}
       ]
@@ -1369,7 +1369,7 @@
     {
       "cna": "MON-CSIRT",
       "errors": [
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 7}
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 11}
       ]
     },
     {
@@ -1464,8 +1464,8 @@
     {
       "cna": "N-able",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 20},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 44}
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 28},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 52}
       ]
     },
     {
@@ -1496,7 +1496,7 @@
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 24},
         {"errorCode": "E006", "errorName": "check-affected-product-present", "errorCount": 4},
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 102},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 237},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 244},
         {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 224}
       ]
     },
@@ -1538,9 +1538,9 @@
     {
       "cna": "NLnet Labs",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 25},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 27},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 9},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 738}
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 844}
       ]
     },
     {
@@ -1610,7 +1610,7 @@
     {
       "cna": "Nozomi",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 477},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 505},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 103}
       ]
     },
@@ -1838,10 +1838,10 @@
       "cna": "Patchstack",
       "errors": [
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 3},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 8165},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 8164},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 2},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 2},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 20787},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 20815},
         {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 122}
       ]
     },
@@ -1907,7 +1907,7 @@
       "errors": [
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 36},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 126},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 91},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 94},
         {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 34}
       ]
     },
@@ -2330,8 +2330,8 @@
       "errors": [
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 3},
         {"errorCode": "E006", "errorName": "check-affected-product-present", "errorCount": 1},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 147},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 843},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 151},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 844},
         {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 104}
       ]
     },
@@ -2501,7 +2501,7 @@
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 1568},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 1991},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 1},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 112902}
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 113010}
       ]
     },
     {
@@ -2509,8 +2509,8 @@
       "errors": [
         {"errorCode": "E002", "errorName": "check-duplicate-reference-url", "errorCount": 4},
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 1},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 7984},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 4969},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 8132},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 5010},
         {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 278},
         {"errorCode": "E020", "errorName": "check-unicode-escape-sequences", "errorCount": 1}
       ]
@@ -2573,11 +2573,11 @@
     {
       "cna": "Wordfence",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 15732},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 15794},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 53},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 237},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 38060},
-        {"errorCode": "E020", "errorName": "check-unicode-escape-sequences", "errorCount": 3}
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 38272},
+        {"errorCode": "E020", "errorName": "check-unicode-escape-sequences", "errorCount": 4}
       ]
     },
     {
@@ -2752,7 +2752,7 @@
     {
       "cna": "atlassian",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 1031},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 1051},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 3},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 3},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 1753}
@@ -2764,7 +2764,7 @@
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 9},
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 99},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 131},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 3891}
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 3892}
       ]
     },
     {
@@ -3000,7 +3000,7 @@
       "errors": [
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 11},
         {"errorCode": "E006", "errorName": "check-affected-product-present", "errorCount": 1},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 205},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 208},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 1},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 1},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 246}
@@ -3031,7 +3031,7 @@
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 581},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 246},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 1},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 1366}
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 1434}
       ]
     },
     {
@@ -3092,7 +3092,7 @@
       "cna": "fortinet",
       "errors": [
         {"errorCode": "E003", "errorName": "check-description-length", "errorCount": 915},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 488},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 496},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 38},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 11}
       ]
@@ -3254,7 +3254,7 @@
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 119},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 1},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 1},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 361}
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 362}
       ]
     },
     {
@@ -3376,11 +3376,11 @@
       "cna": "microsoft",
       "errors": [
         {"errorCode": "E002", "errorName": "check-duplicate-reference-url", "errorCount": 212},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 36977},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 36981},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 2918},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 2913},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 152902},
-        {"errorCode": "E016", "errorName": "check-cna-rules-v4-descriptions", "errorCount": 12817}
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 152951},
+        {"errorCode": "E016", "errorName": "check-cna-rules-v4-descriptions", "errorCount": 12818}
       ]
     },
     {
@@ -3391,7 +3391,7 @@
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 114064},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 114064},
         {"errorCode": "E010", "errorName": "check-invalid-self-references", "errorCount": 166},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 1115},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 1116},
         {"errorCode": "E020", "errorName": "check-unicode-escape-sequences", "errorCount": 4}
       ]
     },
@@ -3526,8 +3526,8 @@
         {"errorCode": "E006", "errorName": "check-affected-product-present", "errorCount": 1},
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 271},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 16},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 1466},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 848}
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 1524},
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 872}
       ]
     },
     {
@@ -3615,11 +3615,11 @@
         {"errorCode": "E002", "errorName": "check-duplicate-reference-url", "errorCount": 668},
         {"errorCode": "E003", "errorName": "check-description-length", "errorCount": 1},
         {"errorCode": "E006", "errorName": "check-affected-product-present", "errorCount": 41},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 25601},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 25614},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 8370},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 6748},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 59},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 9930},
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 10030},
         {"errorCode": "E020", "errorName": "check-unicode-escape-sequences", "errorCount": 1}
       ]
     },
@@ -3885,7 +3885,7 @@
     {
       "cna": "zdi",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 651},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 656},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 7},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 7},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 61}
