@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T20:50:08Z",
+  "generatedAt": "2026-12-17T04:45:07Z",
   "results": [
     {
       "cna": "1E",
@@ -407,7 +407,7 @@
       "cna": "CPANSec",
       "errors": [
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 2},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 629},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 639},
         {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 752}
       ]
     },
@@ -476,7 +476,7 @@
     {
       "cna": "Checkmk",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 302},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 304},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 1}
       ]
     },
@@ -842,7 +842,7 @@
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 9},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 76},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 49},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 312}
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 360}
       ]
     },
     {
@@ -2328,8 +2328,8 @@
     {
       "cna": "TPLink",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 761},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 910}
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 763},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 912}
       ]
     },
     {
@@ -2519,9 +2519,9 @@
       "cna": "VulDB",
       "errors": [
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 1575},
-        {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 2016},
+        {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 2019},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 1},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 115012}
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 115128}
       ]
     },
     {
@@ -2529,8 +2529,8 @@
       "errors": [
         {"errorCode": "E002", "errorName": "check-duplicate-reference-url", "errorCount": 4},
         {"errorCode": "E004", "errorName": "check-leading-trailing-space", "errorCount": 1},
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 8628},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 5266},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 8655},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 5409},
         {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 278},
         {"errorCode": "E020", "errorName": "check-unicode-escape-sequences", "errorCount": 1}
       ]
@@ -2593,10 +2593,10 @@
     {
       "cna": "Wordfence",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 16097},
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 16139},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 56},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 237},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 39110},
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 39216},
         {"errorCode": "E020", "errorName": "check-unicode-escape-sequences", "errorCount": 4}
       ]
     },
@@ -2767,7 +2767,7 @@
         {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 4858},
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 3082},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 2894},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 17741}
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 17749}
       ]
     },
     {
@@ -3640,7 +3640,7 @@
         {"errorCode": "E008", "errorName": "check-invalid-vendor-string", "errorCount": 8370},
         {"errorCode": "E009", "errorName": "check-invalid-product-string", "errorCount": 6748},
         {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 59},
-        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 10838},
+        {"errorCode": "E019", "errorName": "check-cna-rules-v4-timeline", "errorCount": 10862},
         {"errorCode": "E020", "errorName": "check-unicode-escape-sequences", "errorCount": 1}
       ]
     },
@@ -3884,8 +3884,8 @@
     {
       "cna": "wikimedia-foundation",
       "errors": [
-        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 373},
-        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 176}
+        {"errorCode": "E007", "errorName": "check-invalid-version-string", "errorCount": 387},
+        {"errorCode": "E011", "errorName": "check-custom-version-type", "errorCount": 317}
       ]
     },
     {

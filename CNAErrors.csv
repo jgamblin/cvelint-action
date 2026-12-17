@@ -132,7 +132,7 @@
 "CODRA","E007","check-invalid-version-string",17
 "CODRA","E011","check-custom-version-type",6
 "CPANSec","E007","check-invalid-version-string",2
-"CPANSec","E011","check-custom-version-type",629
+"CPANSec","E011","check-custom-version-type",639
 "CPANSec","E019","check-cna-rules-v4-timeline",752
 "CSA","E006","check-affected-product-present",1
 "CSA","E007","check-invalid-version-string",90
@@ -151,7 +151,7 @@
 "Centreon","E011","check-custom-version-type",76
 "Checkmarx","E007","check-invalid-version-string",169
 "Checkmarx","E011","check-custom-version-type",2
-"Checkmk","E007","check-invalid-version-string",302
+"Checkmk","E007","check-invalid-version-string",304
 "Checkmk","E011","check-custom-version-type",1
 "Chrome","E002","check-duplicate-reference-url",2
 "Chrome","E003","check-description-length",1
@@ -267,7 +267,7 @@
 "Fluid Attacks","E007","check-invalid-version-string",9
 "Fluid Attacks","E008","check-invalid-vendor-string",76
 "Fluid Attacks","E011","check-custom-version-type",49
-"Fluid Attacks","E019","check-cna-rules-v4-timeline",312
+"Fluid Attacks","E019","check-cna-rules-v4-timeline",360
 "Forescout","E011","check-custom-version-type",5
 "ForgeRock","E011","check-custom-version-type",10
 "Fortra","E004","check-leading-trailing-space",4
@@ -758,8 +758,8 @@
 "THA-PSIRT","E011","check-custom-version-type",19
 "TML","E004","check-leading-trailing-space",31
 "TML","E011","check-custom-version-type",6
-"TPLink","E007","check-invalid-version-string",761
-"TPLink","E011","check-custom-version-type",910
+"TPLink","E007","check-invalid-version-string",763
+"TPLink","E011","check-custom-version-type",912
 "TQtC","E011","check-custom-version-type",5
 "TR-CERT","E004","check-leading-trailing-space",3
 "TR-CERT","E006","check-affected-product-present",1
@@ -814,13 +814,13 @@
 "Vivo","E007","check-invalid-version-string",27
 "Vivo","E011","check-custom-version-type",11
 "VulDB","E007","check-invalid-version-string",1575
-"VulDB","E008","check-invalid-vendor-string",2016
+"VulDB","E008","check-invalid-vendor-string",2019
 "VulDB","E011","check-custom-version-type",1
-"VulDB","E019","check-cna-rules-v4-timeline",115012
+"VulDB","E019","check-cna-rules-v4-timeline",115128
 "VulnCheck","E002","check-duplicate-reference-url",4
 "VulnCheck","E004","check-leading-trailing-space",1
-"VulnCheck","E007","check-invalid-version-string",8628
-"VulnCheck","E011","check-custom-version-type",5266
+"VulnCheck","E007","check-invalid-version-string",8655
+"VulnCheck","E011","check-custom-version-type",5409
 "VulnCheck","E019","check-cna-rules-v4-timeline",278
 "VulnCheck","E020","check-unicode-escape-sequences",1
 "WDC PSIRT","E004","check-leading-trailing-space",13
@@ -843,10 +843,10 @@
 "WindRiver","E007","check-invalid-version-string",6
 "WindRiver","E011","check-custom-version-type",2
 "Wiz","E007","check-invalid-version-string",30
-"Wordfence","E007","check-invalid-version-string",16097
+"Wordfence","E007","check-invalid-version-string",16139
 "Wordfence","E008","check-invalid-vendor-string",56
 "Wordfence","E011","check-custom-version-type",237
-"Wordfence","E019","check-cna-rules-v4-timeline",39110
+"Wordfence","E019","check-cna-rules-v4-timeline",39216
 "Wordfence","E020","check-unicode-escape-sequences",4
 "WrenSecurity","E007","check-invalid-version-string",1
 "XEN","E004","check-leading-trailing-space",15
@@ -912,7 +912,7 @@
 "apple","E007","check-invalid-version-string",4858
 "apple","E008","check-invalid-vendor-string",3082
 "apple","E009","check-invalid-product-string",2894
-"apple","E011","check-custom-version-type",17741
+"apple","E011","check-custom-version-type",17749
 "atlassian","E007","check-invalid-version-string",1051
 "atlassian","E008","check-invalid-vendor-string",3
 "atlassian","E009","check-invalid-product-string",3
@@ -1295,7 +1295,7 @@
 "redhat","E008","check-invalid-vendor-string",8370
 "redhat","E009","check-invalid-product-string",6748
 "redhat","E011","check-custom-version-type",59
-"redhat","E019","check-cna-rules-v4-timeline",10838
+"redhat","E019","check-cna-rules-v4-timeline",10862
 "redhat","E020","check-unicode-escape-sequences",1
 "redhat-cnalr","E007","check-invalid-version-string",23
 "redhat-cnalr","E011","check-custom-version-type",3
@@ -1394,8 +1394,8 @@
 "vmware","E011","check-custom-version-type",1285
 "vmware","E019","check-cna-rules-v4-timeline",8
 "wibu","E011","check-custom-version-type",13
-"wikimedia-foundation","E007","check-invalid-version-string",373
-"wikimedia-foundation","E011","check-custom-version-type",176
+"wikimedia-foundation","E007","check-invalid-version-string",387
+"wikimedia-foundation","E011","check-custom-version-type",317
 "wolfSSL","E004","check-leading-trailing-space",5
 "wolfSSL","E007","check-invalid-version-string",75
 "yandex","E007","check-invalid-version-string",27
