@@ -127,7 +127,7 @@
 "CERTVDE","E009","check-invalid-product-string",2
 "CERTVDE","E011","check-custom-version-type",1200
 "CIRCL","E006","check-affected-product-present",3
-"CIRCL","E007","check-invalid-version-string",572
+"CIRCL","E007","check-invalid-version-string",580
 "CIRCL","E019","check-cna-rules-v4-timeline",12
 "CODRA","E007","check-invalid-version-string",17
 "CODRA","E011","check-custom-version-type",6
@@ -151,7 +151,7 @@
 "Centreon","E011","check-custom-version-type",97
 "Checkmarx","E007","check-invalid-version-string",169
 "Checkmarx","E011","check-custom-version-type",2
-"Checkmk","E007","check-invalid-version-string",307
+"Checkmk","E007","check-invalid-version-string",309
 "Checkmk","E011","check-custom-version-type",1
 "Chrome","E002","check-duplicate-reference-url",2
 "Chrome","E003","check-description-length",4
@@ -249,7 +249,7 @@
 "ExtremeNetworks","E011","check-custom-version-type",16
 "F-SecureUS","E007","check-invalid-version-string",32
 "F-SecureUS","E011","check-custom-version-type",29
-"FB","E007","check-invalid-version-string",69
+"FB","E007","check-invalid-version-string",70
 "FERMAX","E007","check-invalid-version-string",2
 "FERMAX","E011","check-custom-version-type",4
 "FSI","E007","check-invalid-version-string",24
@@ -266,14 +266,14 @@
 "Fluid Attacks","E007","check-invalid-version-string",11
 "Fluid Attacks","E008","check-invalid-vendor-string",76
 "Fluid Attacks","E011","check-custom-version-type",46
-"Fluid Attacks","E019","check-cna-rules-v4-timeline",456
+"Fluid Attacks","E019","check-cna-rules-v4-timeline",464
 "Forescout","E011","check-custom-version-type",5
 "ForgeRock","E011","check-custom-version-type",10
 "Fortra","E004","check-leading-trailing-space",4
 "Fortra","E007","check-invalid-version-string",48
 "Fortra","E011","check-custom-version-type",44
 "Fortra","E019","check-cna-rules-v4-timeline",8
-"Foxit","E007","check-invalid-version-string",391
+"Foxit","E007","check-invalid-version-string",395
 "GE GP","E004","check-leading-trailing-space",1
 "GE GP","E011","check-custom-version-type",3
 "GEHC","E007","check-invalid-version-string",1
@@ -428,7 +428,7 @@
 "Liferay","E004","check-leading-trailing-space",1
 "Liferay","E007","check-invalid-version-string",5
 "Linaro","E007","check-invalid-version-string",14
-"Linux","E007","check-invalid-version-string",160560
+"Linux","E007","check-invalid-version-string",160552
 "Logitech","E006","check-affected-product-present",1
 "Logitech","E007","check-invalid-version-string",6
 "Logitech","E011","check-custom-version-type",13
@@ -515,7 +515,7 @@
 "NetScaler","E007","check-invalid-version-string",111
 "Netskope","E004","check-leading-trailing-space",3
 "Netskope","E006","check-affected-product-present",1
-"Netskope","E007","check-invalid-version-string",9
+"Netskope","E007","check-invalid-version-string",10
 "Netskope","E011","check-custom-version-type",19
 "Nintendo","E011","check-custom-version-type",1
 "Nitro","E011","check-custom-version-type",1
@@ -597,7 +597,7 @@
 "Patchstack","E007","check-invalid-version-string",8154
 "Patchstack","E008","check-invalid-vendor-string",2
 "Patchstack","E009","check-invalid-product-string",2
-"Patchstack","E011","check-custom-version-type",21510
+"Patchstack","E011","check-custom-version-type",21540
 "Patchstack","E019","check-cna-rules-v4-timeline",122
 "Payara","E004","check-leading-trailing-space",1
 "Payara","E007","check-invalid-version-string",6
@@ -624,7 +624,7 @@
 "Pointsharp","E011","check-custom-version-type",4
 "PostgreSQL","E007","check-invalid-version-string",43
 "PostgreSQL","E008","check-invalid-vendor-string",136
-"PostgreSQL","E011","check-custom-version-type",108
+"PostgreSQL","E011","check-custom-version-type",116
 "PostgreSQL","E019","check-cna-rules-v4-timeline",34
 "Profelis","E011","check-custom-version-type",2
 "Profisee","E011","check-custom-version-type",1
@@ -818,11 +818,11 @@
 "VulDB","E007","check-invalid-version-string",1740
 "VulDB","E008","check-invalid-vendor-string",2058
 "VulDB","E011","check-custom-version-type",1
-"VulDB","E019","check-cna-rules-v4-timeline",117294
+"VulDB","E019","check-cna-rules-v4-timeline",117350
 "VulnCheck","E002","check-duplicate-reference-url",4
 "VulnCheck","E004","check-leading-trailing-space",1
-"VulnCheck","E007","check-invalid-version-string",9235
-"VulnCheck","E011","check-custom-version-type",5640
+"VulnCheck","E007","check-invalid-version-string",9270
+"VulnCheck","E011","check-custom-version-type",5643
 "VulnCheck","E019","check-cna-rules-v4-timeline",278
 "VulnCheck","E020","check-unicode-escape-sequences",1
 "WDC PSIRT","E004","check-leading-trailing-space",13
@@ -904,7 +904,7 @@
 "apache","E002","check-duplicate-reference-url",42
 "apache","E004","check-leading-trailing-space",155
 "apache","E006","check-affected-product-present",1
-"apache","E007","check-invalid-version-string",2863
+"apache","E007","check-invalid-version-string",2872
 "apache","E008","check-invalid-vendor-string",142
 "apache","E009","check-invalid-product-string",3
 "apache","E010","check-invalid-self-references",1
@@ -1001,7 +1001,7 @@
 "debian","E011","check-custom-version-type",11
 "dell","E004","check-leading-trailing-space",311
 "dell","E006","check-affected-product-present",1
-"dell","E007","check-invalid-version-string",8931
+"dell","E007","check-invalid-version-string",8973
 "dell","E008","check-invalid-vendor-string",473
 "dell","E009","check-invalid-product-string",323
 "dell","E011","check-custom-version-type",757
@@ -1157,7 +1157,7 @@
 "joshbressers","E008","check-invalid-vendor-string",1
 "joshbressers","E009","check-invalid-product-string",1
 "jpcert","E004","check-leading-trailing-space",10
-"jpcert","E007","check-invalid-version-string",6321
+"jpcert","E007","check-invalid-version-string",6325
 "jpcert","E008","check-invalid-vendor-string",794
 "jpcert","E009","check-invalid-product-string",795
 "juniper","E002","check-duplicate-reference-url",1
@@ -1197,10 +1197,10 @@
 "microsoft","E016","check-cna-rules-v4-descriptions",12832
 "mitre","E002","check-duplicate-reference-url",1096
 "mitre","E007","check-invalid-version-string",114705
-"mitre","E008","check-invalid-vendor-string",114061
-"mitre","E009","check-invalid-product-string",114061
+"mitre","E008","check-invalid-vendor-string",114060
+"mitre","E009","check-invalid-product-string",114060
 "mitre","E010","check-invalid-self-references",166
-"mitre","E011","check-custom-version-type",1209
+"mitre","E011","check-custom-version-type",1217
 "mitre","E020","check-unicode-escape-sequences",4
 "mongodb","E004","check-leading-trailing-space",5
 "mongodb","E007","check-invalid-version-string",132
@@ -1298,7 +1298,7 @@
 "redhat","E008","check-invalid-vendor-string",8370
 "redhat","E009","check-invalid-product-string",6748
 "redhat","E011","check-custom-version-type",59
-"redhat","E019","check-cna-rules-v4-timeline",11374
+"redhat","E019","check-cna-rules-v4-timeline",11402
 "redhat","E020","check-unicode-escape-sequences",1
 "redhat-cnalr","E007","check-invalid-version-string",23
 "redhat-cnalr","E011","check-custom-version-type",3
@@ -1327,8 +1327,8 @@
 "schneider","E011","check-custom-version-type",191
 "seal","E007","check-invalid-version-string",3
 "securin","E007","check-invalid-version-string",15
-"securin","E011","check-custom-version-type",73
-"securin","E019","check-cna-rules-v4-timeline",350
+"securin","E011","check-custom-version-type",97
+"securin","E019","check-cna-rules-v4-timeline",464
 "sgi","E007","check-invalid-version-string",11
 "sgi","E008","check-invalid-vendor-string",11
 "sgi","E009","check-invalid-product-string",11
