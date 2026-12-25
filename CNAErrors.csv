@@ -116,7 +116,7 @@
 "Bull","E007","check-invalid-version-string",2
 "Bull","E011","check-custom-version-type",2
 "CERT-In","E004","check-leading-trailing-space",33
-"CERT-In","E007","check-invalid-version-string",142
+"CERT-In","E007","check-invalid-version-string",148
 "CERT-In","E011","check-custom-version-type",72
 "CERT-PL","E004","check-leading-trailing-space",21
 "CERT-PL","E007","check-invalid-version-string",610
@@ -399,7 +399,7 @@
 "JFROG","E019","check-cna-rules-v4-timeline",92
 "JetBrains","E004","check-leading-trailing-space",3
 "JetBrains","E007","check-invalid-version-string",1366
-"JetBrains","E011","check-custom-version-type",41
+"JetBrains","E011","check-custom-version-type",43
 "Joomla","E007","check-invalid-version-string",25
 "Joomla","E008","check-invalid-vendor-string",1
 "KNIME","E004","check-leading-trailing-space",3
@@ -485,7 +485,7 @@
 "NCSC.ch","E011","check-custom-version-type",244
 "NCSC.ch","E019","check-cna-rules-v4-timeline",224
 "NEC","E004","check-leading-trailing-space",7
-"NEC","E007","check-invalid-version-string",1120
+"NEC","E007","check-invalid-version-string",1121
 "NEC","E008","check-invalid-vendor-string",1
 "NEC","E009","check-invalid-product-string",1
 "NEC","E011","check-custom-version-type",218
@@ -597,7 +597,7 @@
 "Patchstack","E007","check-invalid-version-string",8154
 "Patchstack","E008","check-invalid-vendor-string",2
 "Patchstack","E009","check-invalid-product-string",2
-"Patchstack","E011","check-custom-version-type",21540
+"Patchstack","E011","check-custom-version-type",21599
 "Patchstack","E019","check-cna-rules-v4-timeline",122
 "Payara","E004","check-leading-trailing-space",1
 "Payara","E007","check-invalid-version-string",6
@@ -763,7 +763,7 @@
 "TQtC","E011","check-custom-version-type",5
 "TR-CERT","E004","check-leading-trailing-space",3
 "TR-CERT","E006","check-affected-product-present",1
-"TR-CERT","E007","check-invalid-version-string",166
+"TR-CERT","E007","check-invalid-version-string",168
 "TR-CERT","E011","check-custom-version-type",856
 "TR-CERT","E019","check-cna-rules-v4-timeline",104
 "TRO","E007","check-invalid-version-string",12
@@ -812,17 +812,18 @@
 "VULSec","E011","check-custom-version-type",18
 "Vaadin","E011","check-custom-version-type",81
 "Velneo","E011","check-custom-version-type",8
+"Vestel","E007","check-invalid-version-string",2
 "Vim","E011","check-custom-version-type",6
 "Vivo","E007","check-invalid-version-string",27
 "Vivo","E011","check-custom-version-type",11
 "VulDB","E007","check-invalid-version-string",1740
-"VulDB","E008","check-invalid-vendor-string",2061
+"VulDB","E008","check-invalid-vendor-string",2064
 "VulDB","E011","check-custom-version-type",1
-"VulDB","E019","check-cna-rules-v4-timeline",117578
+"VulDB","E019","check-cna-rules-v4-timeline",117746
 "VulnCheck","E002","check-duplicate-reference-url",4
 "VulnCheck","E004","check-leading-trailing-space",1
-"VulnCheck","E007","check-invalid-version-string",9282
-"VulnCheck","E011","check-custom-version-type",5650
+"VulnCheck","E007","check-invalid-version-string",9278
+"VulnCheck","E011","check-custom-version-type",5666
 "VulnCheck","E019","check-cna-rules-v4-timeline",278
 "VulnCheck","E020","check-unicode-escape-sequences",1
 "WDC PSIRT","E004","check-leading-trailing-space",13
@@ -830,7 +831,7 @@
 "WDC PSIRT","E008","check-invalid-vendor-string",1
 "WDC PSIRT","E009","check-invalid-product-string",1
 "WDC PSIRT","E011","check-custom-version-type",87
-"WPScan","E007","check-invalid-version-string",4748
+"WPScan","E007","check-invalid-version-string",4763
 "WPScan","E008","check-invalid-vendor-string",11
 "WPScan","E009","check-invalid-product-string",11
 "WPScan","E011","check-custom-version-type",3167
@@ -1157,7 +1158,7 @@
 "joshbressers","E008","check-invalid-vendor-string",1
 "joshbressers","E009","check-invalid-product-string",1
 "jpcert","E004","check-leading-trailing-space",10
-"jpcert","E007","check-invalid-version-string",6329
+"jpcert","E007","check-invalid-version-string",6332
 "jpcert","E008","check-invalid-vendor-string",794
 "jpcert","E009","check-invalid-product-string",795
 "juniper","E002","check-duplicate-reference-url",1
@@ -1200,7 +1201,7 @@
 "mitre","E008","check-invalid-vendor-string",114060
 "mitre","E009","check-invalid-product-string",114060
 "mitre","E010","check-invalid-self-references",166
-"mitre","E011","check-custom-version-type",1218
+"mitre","E011","check-custom-version-type",1219
 "mitre","E020","check-unicode-escape-sequences",4
 "mongodb","E004","check-leading-trailing-space",5
 "mongodb","E007","check-invalid-version-string",132
@@ -1412,6 +1413,6 @@
 "zephyr","E007","check-invalid-version-string",194
 "zephyr","E011","check-custom-version-type",94
 "zte","E004","check-leading-trailing-space",16
-"zte","E007","check-invalid-version-string",135
+"zte","E007","check-invalid-version-string",137
 "zte","E008","check-invalid-vendor-string",67
 "zte","E011","check-custom-version-type",63
