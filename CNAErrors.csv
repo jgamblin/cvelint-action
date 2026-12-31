@@ -24,14 +24,14 @@
 "AISLE","E011","check-custom-version-type",133
 "AMD","E004","check-leading-trailing-space",83
 "AMD","E006","check-affected-product-present",3
-"AMD","E007","check-invalid-version-string",2930
+"AMD","E007","check-invalid-version-string",3018
 "AMD","E008","check-invalid-vendor-string",6
 "AMD","E011","check-custom-version-type",156
 "AMI","E004","check-leading-trailing-space",25
 "AMI","E011","check-custom-version-type",17
 "AMZN","E006","check-affected-product-present",12
 "AMZN","E007","check-invalid-version-string",28
-"AMZN","E011","check-custom-version-type",425
+"AMZN","E011","check-custom-version-type",430
 "ARTICA","E011","check-custom-version-type",10
 "ASR","E004","check-leading-trailing-space",4
 "ASR","E006","check-affected-product-present",5
@@ -294,7 +294,7 @@
 "GitHub_M","E001","check-reference-url-protocol",1
 "GitHub_M","E002","check-duplicate-reference-url",19
 "GitHub_M","E004","check-leading-trailing-space",514
-"GitHub_M","E007","check-invalid-version-string",35699
+"GitHub_M","E007","check-invalid-version-string",35735
 "GitHub_M","E008","check-invalid-vendor-string",33
 "GitHub_M","E009","check-invalid-product-string",32
 "GitHub_M","E011","check-custom-version-type",123
@@ -818,14 +818,14 @@
 "Vim","E011","check-custom-version-type",12
 "Vivo","E007","check-invalid-version-string",27
 "Vivo","E011","check-custom-version-type",11
-"VulDB","E007","check-invalid-version-string",1743
-"VulDB","E008","check-invalid-vendor-string",2098
+"VulDB","E007","check-invalid-version-string",1744
+"VulDB","E008","check-invalid-vendor-string",2116
 "VulDB","E011","check-custom-version-type",1
-"VulDB","E019","check-cna-rules-v4-timeline",119062
+"VulDB","E019","check-cna-rules-v4-timeline",119290
 "VulnCheck","E002","check-duplicate-reference-url",4
 "VulnCheck","E004","check-leading-trailing-space",1
-"VulnCheck","E007","check-invalid-version-string",9641
-"VulnCheck","E011","check-custom-version-type",5763
+"VulnCheck","E007","check-invalid-version-string",9657
+"VulnCheck","E011","check-custom-version-type",5767
 "VulnCheck","E019","check-cna-rules-v4-timeline",278
 "VulnCheck","E020","check-unicode-escape-sequences",1
 "WDC PSIRT","E004","check-leading-trailing-space",13
@@ -1199,11 +1199,11 @@
 "microsoft","E011","check-custom-version-type",153541
 "microsoft","E016","check-cna-rules-v4-descriptions",12895
 "mitre","E002","check-duplicate-reference-url",1096
-"mitre","E007","check-invalid-version-string",114729
+"mitre","E007","check-invalid-version-string",114737
 "mitre","E008","check-invalid-vendor-string",114060
 "mitre","E009","check-invalid-product-string",114060
 "mitre","E010","check-invalid-self-references",166
-"mitre","E011","check-custom-version-type",1427
+"mitre","E011","check-custom-version-type",1432
 "mitre","E020","check-unicode-escape-sequences",4
 "mongodb","E004","check-leading-trailing-space",5
 "mongodb","E007","check-invalid-version-string",132
@@ -1301,7 +1301,7 @@
 "redhat","E008","check-invalid-vendor-string",8370
 "redhat","E009","check-invalid-product-string",6748
 "redhat","E011","check-custom-version-type",59
-"redhat","E019","check-cna-rules-v4-timeline",11486
+"redhat","E019","check-cna-rules-v4-timeline",11514
 "redhat","E020","check-unicode-escape-sequences",1
 "redhat-cnalr","E007","check-invalid-version-string",23
 "redhat-cnalr","E011","check-custom-version-type",3
@@ -1338,7 +1338,7 @@
 "siemens","E002","check-duplicate-reference-url",3
 "siemens","E007","check-invalid-version-string",6893
 "siemens","E008","check-invalid-vendor-string",40
-"siemens","E011","check-custom-version-type",14711
+"siemens","E011","check-custom-version-type",14827
 "snyk","E004","check-leading-trailing-space",35
 "snyk","E007","check-invalid-version-string",451
 "snyk","E008","check-invalid-vendor-string",937
